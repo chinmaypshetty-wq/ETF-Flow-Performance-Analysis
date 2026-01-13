@@ -1,0 +1,10 @@
+### 6. Requirements File
+Create a file named `requirements.txt` containing:
+```text
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+scipy
